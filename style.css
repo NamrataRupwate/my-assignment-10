@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+.external-div {
+    background-color: lightcoral;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.external-div h3 {
+    color: white;
+}
+
+.external-div p {
+    color: white;
+    line-height: 1.5;
+}
