@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>CSS Integration Methods</title>
+     <!-- Document-level (Internal) CSS -->
+    <style>
+        h2 {
+            color: purple;
+            text-align: center;
+        }
+        .internal-paragraph {
+            font-size: 18px;
+            color: darkgreen;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Understanding CSS Integration</h1>
+
+    <!-- Inline CSS -->
+    <p style="color: blue; font-weight: bold;">
+        This paragraph uses inline CSS for its styling.
+    </p>
+
+    <h2>Document-Level CSS Example</h2>
+    <p class="internal-paragraph">
+        This paragraph is styled using document-level (internal) CSS defined in the &lt;head&gt; section.
+    </p>
+
+    <div class="external-div">
+        <h3>External CSS Example</h3>
+        <p>This text and the surrounding div are styled using an external CSS file.</p>
+    </div>
+</body>
+</html>
